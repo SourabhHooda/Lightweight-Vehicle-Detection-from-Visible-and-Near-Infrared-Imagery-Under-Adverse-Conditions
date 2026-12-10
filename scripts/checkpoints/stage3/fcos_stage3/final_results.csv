@@ -1,0 +1,2 @@
+model,fusion_type,precision,recall,f1,mAP50,mAP50_95
+fcos,feature_level,0.711321,0.419403,0.527680,0.408189,0.291177

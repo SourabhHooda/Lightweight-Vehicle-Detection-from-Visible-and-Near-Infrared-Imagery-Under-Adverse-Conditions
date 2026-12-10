@@ -1,0 +1,114 @@
+yolo26m rgb 42
+yolo26m rgbn 42
+yolo26m-acm rgbn 42
+yolo26m joint 42
+yolo26s rgb 42
+yolo26s rgbn 42
+yolo26s-acm rgbn 42
+yolo26s joint 42
+yolo26n rgb 42
+yolo26n rgbn 42
+yolo26n-acm rgbn 42
+yolo26n joint 42
+rtdetr-l rgbn 42
+rtdetr-lf rgb 42 leakfree
+rtdetr-lf nir 42 leakfree
+yolo26m rgb 42 rasmd
+yolo26m swir 42 rasmd
+yolo26m rgbn 42 rasmd
+yolo26m-acm rgbn 42 rasmd
+yolo26s rgb 42 rasmd
+yolo26s swir 42 rasmd
+yolo26s rgbn 42 rasmd
+yolo26s-acm rgbn 42 rasmd
+yolo26n rgb 42 rasmd
+yolo26n swir 42 rasmd
+yolo26n rgbn 42 rasmd
+yolo26n-acm rgbn 42 rasmd
+yolo26s rgb 42 rasmd-official
+yolo26s swir 42 rasmd-official
+yolo26m-cft rgbn 42
+yolo26m-acmia rgbn 42
+yolo26m-acmlum rgbn 42
+yolo26s-cft rgbn 42
+yolo26s-acmia rgbn 42
+yolo26s-acmlum rgbn 42
+yolo26n-cft rgbn 42
+yolo26n-acmia rgbn 42
+yolo26n-acmlum rgbn 42
+yolo26m rgb 7
+yolo26m rgbn 7
+yolo26m-acm rgbn 7
+yolo26m joint 7
+yolo26s rgb 7
+yolo26s rgbn 7
+yolo26s-acm rgbn 7
+yolo26s joint 7
+yolo26n rgb 7
+yolo26n rgbn 7
+yolo26n-acm rgbn 7
+yolo26n joint 7
+rtdetr-l rgbn 7
+rtdetr-lf rgb 7 leakfree
+rtdetr-lf nir 7 leakfree
+yolo26m rgb 7 rasmd
+yolo26m swir 7 rasmd
+yolo26m rgbn 7 rasmd
+yolo26m-acm rgbn 7 rasmd
+yolo26s rgb 7 rasmd
+yolo26s swir 7 rasmd
+yolo26s rgbn 7 rasmd
+yolo26s-acm rgbn 7 rasmd
+yolo26n rgb 7 rasmd
+yolo26n swir 7 rasmd
+yolo26n rgbn 7 rasmd
+yolo26n-acm rgbn 7 rasmd
+yolo26s rgb 7 rasmd-official
+yolo26s swir 7 rasmd-official
+yolo26m-cft rgbn 7
+yolo26m-acmia rgbn 7
+yolo26m-acmlum rgbn 7
+yolo26s-cft rgbn 7
+yolo26s-acmia rgbn 7
+yolo26s-acmlum rgbn 7
+yolo26n-cft rgbn 7
+yolo26n-acmia rgbn 7
+yolo26n-acmlum rgbn 7
+yolo26m rgb 123
+yolo26m rgbn 123
+yolo26m-acm rgbn 123
+yolo26m joint 123
+yolo26s rgb 123
+yolo26s rgbn 123
+yolo26s-acm rgbn 123
+yolo26s joint 123
+yolo26n rgb 123
+yolo26n rgbn 123
+yolo26n-acm rgbn 123
+yolo26n joint 123
+rtdetr-l rgbn 123
+rtdetr-lf rgb 123 leakfree
+rtdetr-lf nir 123 leakfree
+yolo26m rgb 123 rasmd
+yolo26m swir 123 rasmd
+yolo26m rgbn 123 rasmd
+yolo26m-acm rgbn 123 rasmd
+yolo26s rgb 123 rasmd
+yolo26s swir 123 rasmd
+yolo26s rgbn 123 rasmd
+yolo26s-acm rgbn 123 rasmd
+yolo26n rgb 123 rasmd
+yolo26n swir 123 rasmd
+yolo26n rgbn 123 rasmd
+yolo26n-acm rgbn 123 rasmd
+yolo26s rgb 123 rasmd-official
+yolo26s swir 123 rasmd-official
+yolo26m-cft rgbn 123
+yolo26m-acmia rgbn 123
+yolo26m-acmlum rgbn 123
+yolo26s-cft rgbn 123
+yolo26s-acmia rgbn 123
+yolo26s-acmlum rgbn 123
+yolo26n-cft rgbn 123
+yolo26n-acmia rgbn 123
+yolo26n-acmlum rgbn 123

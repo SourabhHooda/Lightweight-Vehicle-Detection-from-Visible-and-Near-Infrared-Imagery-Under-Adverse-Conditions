@@ -1,0 +1,18 @@
+[build-system]
+requires = ["setuptools>=64"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "rgbnir-det"
+version = "1.0.0"
+description = "Leakage-free RGB and RGB-NIR vehicle detection under adverse conditions (IDD-AW)"
+readme = "README.md"
+requires-python = ">=3.10"
+license = { text = "MIT" }
+authors = [{ name = "Sourabh" }, { name = "Deepak Dhillon" }, { name = "Vijay Khatkar" }]
+
+[tool.setuptools]
+packages = ["rgbnir_det"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]

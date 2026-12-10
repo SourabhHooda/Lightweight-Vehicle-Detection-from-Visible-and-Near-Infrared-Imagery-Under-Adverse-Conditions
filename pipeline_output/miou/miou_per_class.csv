@@ -1,0 +1,55 @@
+model,stream,class,n_gt,tp,fp,fn,miou,miou_matched
+baseline,rgb,autorickshaw,112,95,68,17,0.76457,0.897597
+baseline,rgb,bicycle,0,0,15,0,nan,nan
+baseline,rgb,bus,67,58,47,9,0.804991,0.929903
+baseline,rgb,car,1226,1130,542,96,0.836935,0.899583
+baseline,rgb,caravan,4,0,36,4,0.0,nan
+baseline,rgb,motorcycle,770,523,898,247,0.564103,0.739981
+baseline,rgb,trailer,0,0,0,0,nan,nan
+baseline,rgb,truck,163,132,139,31,0.738875,0.905586
+baseline,rgb,vehicle_fallback,2317,1305,3825,1012,0.503393,0.719214
+baseline,ir,autorickshaw,112,85,112,27,0.672981,0.877514
+baseline,ir,bicycle,0,0,26,0,nan,nan
+baseline,ir,bus,67,56,80,11,0.769701,0.920892
+baseline,ir,car,1226,1163,868,63,0.851849,0.887505
+baseline,ir,caravan,4,0,0,4,0.0,nan
+baseline,ir,motorcycle,770,489,705,281,0.520538,0.724179
+baseline,ir,trailer,0,0,0,0,nan,nan
+baseline,ir,truck,163,122,123,41,0.668342,0.888311
+baseline,ir,vehicle_fallback,2317,1121,3823,1196,0.444953,0.706639
+baseline,wbf_fused,autorickshaw,112,99,148,13,0.794601,0.891277
+baseline,wbf_fused,bicycle,0,0,33,0,nan,nan
+baseline,wbf_fused,bus,67,59,108,8,0.818585,0.92958
+baseline,wbf_fused,car,1226,1186,929,40,0.871372,0.894504
+baseline,wbf_fused,caravan,4,0,36,4,0.0,nan
+baseline,wbf_fused,motorcycle,770,547,1115,223,0.582333,0.733669
+baseline,wbf_fused,trailer,0,0,0,0,nan,nan
+baseline,wbf_fused,truck,163,136,183,27,0.750871,0.894986
+baseline,wbf_fused,vehicle_fallback,2317,1416,5058,901,0.533239,0.714742
+experiment6 (fine-tuned),rgb,autorickshaw,112,94,78,18,0.757697,0.898158
+experiment6 (fine-tuned),rgb,bicycle,0,0,21,0,nan,nan
+experiment6 (fine-tuned),rgb,bus,67,57,60,10,0.799022,0.939201
+experiment6 (fine-tuned),rgb,car,1226,1161,620,65,0.855665,0.89693
+experiment6 (fine-tuned),rgb,caravan,4,0,21,4,0.0,nan
+experiment6 (fine-tuned),rgb,motorcycle,770,538,902,232,0.571921,0.737195
+experiment6 (fine-tuned),rgb,trailer,0,0,0,0,nan,nan
+experiment6 (fine-tuned),rgb,truck,163,127,119,36,0.708778,0.904981
+experiment6 (fine-tuned),rgb,vehicle_fallback,2317,1298,3801,1019,0.500398,0.719567
+experiment6 (fine-tuned),ir,autorickshaw,112,79,74,33,0.636852,0.881222
+experiment6 (fine-tuned),ir,bicycle,0,0,15,0,nan,nan
+experiment6 (fine-tuned),ir,bus,67,55,55,12,0.758645,0.924167
+experiment6 (fine-tuned),ir,car,1226,1119,662,107,0.822248,0.889156
+experiment6 (fine-tuned),ir,caravan,4,0,4,4,0.0,nan
+experiment6 (fine-tuned),ir,motorcycle,770,463,536,307,0.503826,0.735904
+experiment6 (fine-tuned),ir,trailer,0,0,0,0,nan,nan
+experiment6 (fine-tuned),ir,truck,163,124,118,39,0.683435,0.892917
+experiment6 (fine-tuned),ir,vehicle_fallback,2317,1074,3433,1243,0.422956,0.70468
+experiment6 (fine-tuned),wbf_fused,autorickshaw,112,97,128,15,0.779406,0.89194
+experiment6 (fine-tuned),wbf_fused,bicycle,0,0,33,0,nan,nan
+experiment6 (fine-tuned),wbf_fused,bus,67,59,93,8,0.822916,0.934498
+experiment6 (fine-tuned),wbf_fused,car,1226,1187,811,39,0.871141,0.893944
+experiment6 (fine-tuned),wbf_fused,caravan,4,0,24,4,0.0,nan
+experiment6 (fine-tuned),wbf_fused,motorcycle,770,560,1022,210,0.591938,0.732601
+experiment6 (fine-tuned),wbf_fused,trailer,0,0,0,0,nan,nan
+experiment6 (fine-tuned),wbf_fused,truck,163,139,178,24,0.766644,0.895552
+experiment6 (fine-tuned),wbf_fused,vehicle_fallback,2317,1420,4758,897,0.529492,0.710973

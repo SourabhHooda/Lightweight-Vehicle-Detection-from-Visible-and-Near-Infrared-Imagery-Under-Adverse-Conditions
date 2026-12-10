@@ -1,0 +1,2 @@
+model,fusion_type,best_epoch,map50
+def_detr,feature_level,67,0.482270

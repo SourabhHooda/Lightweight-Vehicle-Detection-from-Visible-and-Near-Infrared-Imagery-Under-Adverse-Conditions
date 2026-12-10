@@ -1,0 +1,3 @@
+run,overall_map50,overall_map50_95,fog_map50,lowlight_map50,rain_map50,snow_map50,params_M
+rtdetr-x-dual_seed0,0.5477,0.4066,0.5630,0.5563,0.6036,0.3153,111.2
+yolov5xu-dual_seed42,0.5465,0.4049,0.5617,0.5802,0.5900,0.3212,151.3

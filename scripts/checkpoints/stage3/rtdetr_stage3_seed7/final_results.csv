@@ -1,0 +1,2 @@
+model,fusion_type,precision,recall,f1,mAP50,mAP50_95
+rtdetr,feature_level,0.672643,0.531445,0.593765,0.446297,0.347146

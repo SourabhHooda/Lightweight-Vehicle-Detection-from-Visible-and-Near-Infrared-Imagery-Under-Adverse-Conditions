@@ -1,0 +1,8 @@
+# Two-stream late-fusion reference: RT-DETR-L on RGB and on NIR, 3 seeds
+# <arch> <input> <seed>   (one training run per line; used by scripts/run_queue.py)
+rtdetr-l rgb 42
+rtdetr-l nir 42
+rtdetr-l rgb 7
+rtdetr-l nir 7
+rtdetr-l rgb 123
+rtdetr-l nir 123

@@ -1,0 +1,16 @@
+# Template for .cache/scene_split/rgbn/stage1.yaml
+#
+# scripts/scripts/train_stage1_dual.py reads this file from <repo root>/.cache/scene_split/rgbn/stage1.yaml.
+# In the original project it was written by hand; no script in the repository generates it.
+# Copy it there after running build_scene_split.py and build_rgbn_cache.py, and set `path` to the absolute
+# path of <repo root>/.cache/scene_split/rgbn on your machine.
+#
+# Content copied from the original file; only the `path` value was replaced by a placeholder.
+
+# Stage 1 split: all 3,355 annotated training pairs for training, IDD-AW's 475 validation pairs for checkpoint selection
+path: <REPO_ROOT>/.cache/scene_split/rgbn
+train: [train/images, val/images]
+val: test/images
+channels: 4
+nc: 9
+names: [autorickshaw, bicycle, bus, car, caravan, motorcycle, trailer, truck, vehicle_fallback]

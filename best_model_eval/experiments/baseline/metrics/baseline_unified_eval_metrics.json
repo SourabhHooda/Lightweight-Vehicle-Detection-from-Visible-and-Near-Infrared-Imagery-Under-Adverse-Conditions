@@ -1,0 +1,15 @@
+{
+  "rgb_ckpt": "/home/faculty1/Sourabh/vehicle/scripts/checkpoints/stage3/rtdetr_stage3/rtdetr_rgb_stream/weights/best.pt",
+  "ir_ckpt": "/home/faculty1/Sourabh/vehicle/scripts/checkpoints/stage3/rtdetr_stage3/rtdetr_ir_stream/weights/best.pt",
+  "mAP50_wbf": 0.5911570323018489,
+  "mAP50_95_wbf": 0.4516161716064751,
+  "mAP50_rgb_alone": 0.5880516048929373,
+  "mAP50_95_rgb_alone": 0.45199731711509267,
+  "mAP50_ir_alone": 0.5417139674245569,
+  "mAP50_95_ir_alone": 0.40513336789962195,
+  "precision": 0.6549333333333334,
+  "recall": 0.5271517493024254,
+  "f1": 0.5841360447139969,
+  "eval_time_sec": 97.0,
+  "exp_name": "baseline_smoketest"
+}

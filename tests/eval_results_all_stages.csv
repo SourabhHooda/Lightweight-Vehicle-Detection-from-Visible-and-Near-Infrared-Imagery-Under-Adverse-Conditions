@@ -1,0 +1,36 @@
+stage,model,modality,overall_map50,overall_map50_95,fog_map50,fog_map50_95,lowlight_map50,lowlight_map50_95,rain_map50,rain_map50_95,snow_map50,snow_map50_95,notes
+stage1,faster_rcnn,rgb,0.552477,0.39616,0.566615,0.42719,0.593794,0.424799,0.622679,0.431224,0.334163,0.196034,
+stage1,faster_rcnn,nir,0.499184,0.341461,0.526033,0.381284,0.4972,0.335847,0.519843,0.339134,0.32612,0.190565,
+stage1,fcos,rgb,0.393089,0.27456,0.387439,0.289952,0.426097,0.291426,0.439113,0.300117,0.263292,0.154709,
+stage1,fcos,nir,0.292935,0.190703,0.321828,0.225888,0.239221,0.149853,0.344446,0.218949,0.23558,0.133494,
+stage1,retinanet,rgb,0.468597,0.342053,0.462377,0.353946,0.496635,0.374199,0.533211,0.368995,0.319019,0.189233,
+stage1,retinanet,nir,0.423599,0.293203,0.421576,0.308681,0.579037,0.437031,0.45992,0.300965,0.297915,0.169007,
+stage1,def_detr,rgb,0.244397,0.162422,0.245753,0.168072,0.277388,0.194039,0.269786,0.176751,0.258414,0.154569,
+stage1,def_detr,nir,0.192579,0.121131,0.221119,0.145672,0.190076,0.119625,0.210988,0.135522,0.220414,0.135845,
+stage1,rtdetr,rgb,0.584505,0.444372,0.59604,0.466669,0.623654,0.484622,0.660681,0.489985,0.383864,0.255396,
+stage1,rtdetr,nir,0.553151,0.405207,0.576055,0.434417,0.561709,0.417319,0.639571,0.448374,0.330008,0.221904,
+stage1,yolov5xu,rgb,0.540583,0.40445,0.556375,0.432771,0.556699,0.424406,0.617511,0.442895,0.312981,0.205007,
+stage1,yolov5xu,nir,0.495344,0.353015,0.518243,0.389091,0.50752,0.369603,0.551748,0.364953,0.296152,0.188722,
+stage2,yolov5xu,fusion,0.552974,0.411926,0.583697,0.452065,0.561949,0.420415,0.609123,0.436866,0.327524,0.210701,
+stage2,faster_rcnn,fusion,0.549606,0.402805,0.558509,0.427309,0.596481,0.437878,0.622742,0.43574,0.329872,0.213625,
+stage2,fcos,fusion,0.504433,0.360224,0.507026,0.381632,0.523745,0.382659,0.577763,0.385568,0.266098,0.16789,
+stage2,retinanet,fusion,0.469217,0.344307,0.458962,0.351273,0.495293,0.38081,0.535728,0.368673,0.338499,0.203342,
+stage2,rtdetr,fusion,0.532607,0.398487,0.55313,0.420949,0.578592,0.440134,0.582854,0.426003,0.335178,0.212792,
+stage2,def_detr,fusion,0.165882,0.105006,0.186366,0.122564,0.163801,0.104899,0.187343,0.117843,0.215197,0.126869,
+stage3,faster_rcnn,dual_stream,0.549382,0.342414,0.573227,0.374107,0.566751,0.348042,0.609719,0.360903,0.338349,0.179954,
+stage3,fcos,dual_stream,0.528588,0.367585,0.533438,0.39152,0.5673,0.40463,0.599543,0.395679,0.345383,0.191618,
+stage3,retinanet,dual_stream,0.525596,0.377716,0.51114,0.384837,0.586037,0.425584,0.585194,0.403629,0.353469,0.198304,
+stage3,def_detr,dual_stream,0.481988,0.352478,0.481443,0.366309,0.533624,0.393153,0.543954,0.384838,0.300482,0.186252,genuine feature-level fusion: 6ch (RGB||IR concat) DualStreamConvEncoder + CrossModalSEFusion
+stage3,rtdetr,rgb_stream,0.588052,0.451997,0.60959,0.480259,0.610041,0.47636,0.66512,0.496006,0.370109,0.247725,"individual stream, part of WBF late-fusion pair (not true feature fusion despite stage3 label)"
+stage3,rtdetr,ir_stream,0.541714,0.405133,0.571542,0.435519,0.550375,0.413868,0.613725,0.440447,0.287378,0.200314,"individual stream, part of WBF late-fusion pair (not true feature fusion despite stage3 label)"
+stage3,rtdetr,wbf_fused,0.591157,0.451616,0.609325,0.476142,0.604914,0.46881,0.671289,0.496935,0.377761,0.242867,"WBF late-fusion of independent rgb/ir RTDETR streams, NOT true feature-fusion despite stage3 label; compare to rgb_stream row — rgb-alone may beat the fused result"
+stage3,yolo,rgb_stream_only,0.454382,0.314058,0.447772,0.327292,0.496894,0.344385,0.487501,0.321617,0.237924,0.138932,"rgb_stream_only, fusion incomplete — no yolo_ir_stream checkpoint found on disk"
+stage4,ensemble_grand_ensemble,ensemble,0.444301,0.324598,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,"stage4 WBF ensemble strategy=grand_ensemble, weight_mode=ir_boosted, conf=0.25, iou_thr=0.5 — from prior run dated 2026-08-14, not re-run; no per-condition breakdown available (overall only)"
+stage4,ensemble_intra_rgb_ensemble,ensemble,0.44873,0.329246,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,"stage4 WBF ensemble strategy=intra_rgb_ensemble, weight_mode=ir_boosted, conf=0.25, iou_thr=0.5 — from prior run dated 2026-08-14, not re-run; no per-condition breakdown available (overall only)"
+stage4,ensemble_intra_ir_ensemble,ensemble,0.413115,0.297137,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,"stage4 WBF ensemble strategy=intra_ir_ensemble, weight_mode=ir_boosted, conf=0.25, iou_thr=0.5 — from prior run dated 2026-08-14, not re-run; no per-condition breakdown available (overall only)"
+stage4,ensemble_cross_modal_def_detr,ensemble,0.021645,0.004823,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,"stage4 WBF ensemble strategy=cross_modal_def_detr, weight_mode=ir_boosted, conf=0.25, iou_thr=0.5 — from prior run dated 2026-08-14, not re-run; no per-condition breakdown available (overall only)"
+stage4,ensemble_cross_modal_faster_rcnn,ensemble,0.392723,0.271465,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,"stage4 WBF ensemble strategy=cross_modal_faster_rcnn, weight_mode=ir_boosted, conf=0.25, iou_thr=0.5 — from prior run dated 2026-08-14, not re-run; no per-condition breakdown available (overall only)"
+stage4,ensemble_cross_modal_fcos,ensemble,0.217861,0.120189,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,"stage4 WBF ensemble strategy=cross_modal_fcos, weight_mode=ir_boosted, conf=0.25, iou_thr=0.5 — from prior run dated 2026-08-14, not re-run; no per-condition breakdown available (overall only)"
+stage4,ensemble_cross_modal_retinanet,ensemble,0.241303,0.160148,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,"stage4 WBF ensemble strategy=cross_modal_retinanet, weight_mode=ir_boosted, conf=0.25, iou_thr=0.5 — from prior run dated 2026-08-14, not re-run; no per-condition breakdown available (overall only)"
+stage4,ensemble_cross_modal_rtdetr,ensemble,0.431081,0.319647,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,"stage4 WBF ensemble strategy=cross_modal_rtdetr, weight_mode=ir_boosted, conf=0.25, iou_thr=0.5 — from prior run dated 2026-08-14, not re-run; no per-condition breakdown available (overall only)"
+stage4,ensemble_cross_modal_yolov5xu,ensemble,0.433592,0.331532,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,"stage4 WBF ensemble strategy=cross_modal_yolov5xu, weight_mode=ir_boosted, conf=0.25, iou_thr=0.5 — from prior run dated 2026-08-14, not re-run; no per-condition breakdown available (overall only)"

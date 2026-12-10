@@ -1,0 +1,6 @@
+# Four small runs (YOLO26-n, seed 42) to try the pipeline end to end
+# <arch> <input> <seed>   (one training run per line; used by scripts/run_queue.py)
+yolo26n rgb 42
+yolo26n rgbn 42
+yolo26n-acm rgbn 42
+yolo26n joint 42

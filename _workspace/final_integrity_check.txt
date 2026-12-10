@@ -1,0 +1,4 @@
+Final integrity check, 2026-10-22 16:58:33
+inventory (type,size,mtime,path) of 116,911 entries outside git/: identical before/after
+SHA-256 of 23,734 files outside .cache and git (incl. 946 weights): 0 changed, 0 new, 0 errors
+weights also identical to ~/Sourabh/vehicle: 946/946

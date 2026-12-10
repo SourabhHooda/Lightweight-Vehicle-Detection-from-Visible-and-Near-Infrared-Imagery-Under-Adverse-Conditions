@@ -1,0 +1,42 @@
+{
+ "protocol": {
+  "batch": 1,
+  "precision": "FP16",
+  "warmup": 50,
+  "iters": 500,
+  "input": "2048x1536 frame, resized to 640x640",
+  "gpu": "NVIDIA RTX 5000 Ada Generation",
+  "torch": "2.13.0+cu130"
+ },
+ "params_per_stream_M": null,
+ "gflops_per_stream_640": null,
+ "rgb_stream": {
+  "mean_ms": 7.623548213858157,
+  "sd_ms": 0.7367993882722694,
+  "median_ms": 7.526136498199776,
+  "p95_ms": 7.817491167224944,
+  "fps_from_mean": 131.17251599225025
+ },
+ "nir_stream": {
+  "mean_ms": 7.52507094189059,
+  "sd_ms": 0.142833005073889,
+  "median_ms": 7.487700990168378,
+  "p95_ms": 7.797417222172952,
+  "fps_from_mean": 132.889112637224
+ },
+ "wbf_cpu": {
+  "mean_ms": 0.5028356014518067,
+  "sd_ms": 0.015325385822518517,
+  "median_ms": 0.5012594920117408,
+  "p95_ms": 0.51369491557125,
+  "fps_from_mean": 1988.721556534105
+ },
+ "full_pipeline": {
+  "mean_ms": 16.13206547976006,
+  "sd_ms": 0.2166402875818553,
+  "median_ms": 16.087278519989923,
+  "p95_ms": 16.46977221535053,
+  "fps_from_mean": 61.98834248811105
+ },
+ "peak_gpu_mem_MB": 203.42626953125
+}

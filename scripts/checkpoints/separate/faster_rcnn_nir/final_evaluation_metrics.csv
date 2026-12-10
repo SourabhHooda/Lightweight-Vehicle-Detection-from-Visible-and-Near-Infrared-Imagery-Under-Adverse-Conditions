@@ -1,0 +1,2 @@
+final_epoch,target_epochs,completed_all_epochs,train_loss,precision,recall,f1,map50,map50_95,map75,mar100,fitness,best_epoch,best_fitness
+70,70,1,0.337241,0.487250,0.459326,0.472876,0.479276,0.330621,0.366098,0.415442,0.330621,6,0.341456

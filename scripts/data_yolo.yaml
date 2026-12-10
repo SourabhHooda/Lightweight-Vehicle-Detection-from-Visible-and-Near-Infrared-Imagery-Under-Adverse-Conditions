@@ -1,0 +1,14 @@
+path: /home/faculty1/Sourabh/vehicle/dataset
+train: rgb/train
+val: rgb/test
+nc: 9
+names:
+  - autorickshaw
+  - bicycle
+  - bus
+  - car
+  - caravan
+  - motorcycle
+  - trailer
+  - truck
+  - vehicle_fallback

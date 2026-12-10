@@ -1,0 +1,15 @@
+# Tested with Python 3.11 on Linux, NVIDIA RTX 5000 Ada (32 GB), driver 595.
+# Install PyTorch for your CUDA version first if the default wheel does not match
+# (https://pytorch.org/get-started/locally/), then: pip install -r requirements.txt
+torch==2.13.0
+torchvision==0.28.0
+# Pinned: YOLO26 support, the training recipes and the 4-channel data-loader patch
+# (scripts/train.py) were validated with this exact version.
+ultralytics==8.4.95
+ultralytics-thop==2.0.20
+numpy==2.4.6
+opencv-python==4.13.0.92
+pycocotools==2.0.11
+matplotlib==3.11.0
+PyYAML==6.0.3
+pytest==9.1.1

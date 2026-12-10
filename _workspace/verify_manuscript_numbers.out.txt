@@ -1,0 +1,257 @@
+[FAIL] Table 3 YOLO26-s CFT latency vs github/results/summary.json: paper 4.9/44.0 ms; file 4.85/44.0 ms
+[FAIL] Table 3 YOLO26-m Gated ACM delta vs RGB: paper −0.006 [−0.013, −0.0001]; recomputed -0.0064 [-0.0128, -0.0000]
+[INFO] Table 3 YOLO26-l RGB latency differs from pipeline_output/single_model/single_model_results.json: paper 4.9/103.7 ms; raw 9.62/97.4 ms (raw values for YOLO26-l / joint RT-DETR-L were taken on a shared GPU)
+[INFO] Table 3 YOLO26-l Joint (on RGB) latency differs from pipeline_output/single_model/single_model_results.json: paper 5.0/103.7 ms; raw 8.76/113.5 ms (raw values for YOLO26-l / joint RT-DETR-L were taken on a shared GPU)
+[INFO] Table 3 RT-DETR-L Joint (on RGB) latency differs from pipeline_output/single_model/single_model_results.json: paper 8.7/162.8 ms; raw 20.03/156.0 ms (raw values for YOLO26-l / joint RT-DETR-L were taken on a shared GPU)
+[INFO] Table 5 most accurate joint model on validation: {'rgb': 'rtdetr-l', 'nir': 'rtdetr-l'}
+[FAIL] Sect. 6: 'three-seed repeat': late fusion 0.595 vs RGB 0.588 at conf 0.25: three-seed means are fused 0.5928 vs RGB 0.5908; the paper's 0.595 / 0.588 equal SEED 42 alone (0.5945 / 0.5881); RGB at its best threshold in the sweep 0.6089
+[INFO] Sect. 6: archived fixed-data-order runs, 9 YOLO26 NIR designs (the paper counts ten, incl. RT-DETR-L 4-channel): above RGB in low light: 9/9; below RGB in fog: 9/9
+
+247 passed, 3 failed, 5 informational
+[PASS] Table 1 Vehicle-fallback train: paper 14,559 file 14559
+[PASS] Table 1 Vehicle-fallback val: paper 1,910 file 1910
+[PASS] Table 1 Vehicle-fallback test: paper 2,317 file 2317
+[PASS] Table 1 Car train: paper 6,258 file 6258
+[PASS] Table 1 Car val: paper 875 file 875
+[PASS] Table 1 Car test: paper 1,226 file 1226
+[PASS] Table 1 Motorcycle train: paper 5,172 file 5172
+[PASS] Table 1 Motorcycle val: paper 677 file 677
+[PASS] Table 1 Motorcycle test: paper 770 file 770
+[PASS] Table 1 Truck train: paper 1,159 file 1159
+[PASS] Table 1 Truck val: paper 165 file 165
+[PASS] Table 1 Truck test: paper 163 file 163
+[PASS] Table 1 Autorickshaw train: paper 887 file 887
+[PASS] Table 1 Autorickshaw val: paper 207 file 207
+[PASS] Table 1 Autorickshaw test: paper 112 file 112
+[PASS] Table 1 Bus train: paper 449 file 449
+[PASS] Table 1 Bus val: paper 70 file 70
+[PASS] Table 1 Bus test: paper 67 file 67
+[PASS] Table 1 bicycle/caravan/trailer train: paper [122, 17, 1] file [122, 17, 1]
+[PASS] Table 1 bicycle/caravan/trailer val: paper [29, 5, 0] file [29, 5, 0]
+[PASS] Table 1 bicycle/caravan/trailer test: paper [0, 4, 0] file [0, 4, 0]
+[PASS] Table 1 images train: paper 2,924 file 2924
+[PASS] Table 1 images val: paper 431 file 431
+[PASS] Table 1 images test: paper 475 file 475
+[PASS] Table 2 RT-DETR RGB: paper 0.585 file 0.5845
+[PASS] Table 2 RT-DETR NIR: paper 0.553 file 0.5532
+[PASS] Table 2 RT-DETR Input: paper 0.533 file 0.5326
+[PASS] Table 2 RT-DETR Feature: paper 0.548 file 0.5477
+[PASS] Table 2 RT-DETR Late: paper 0.568 file 0.5679
+[PASS] Table 2 Faster R-CNN RGB: paper 0.552 file 0.5525
+[PASS] Table 2 Faster R-CNN NIR: paper 0.499 file 0.4992
+[PASS] Table 2 Faster R-CNN Input: paper 0.550 file 0.5496
+[PASS] Table 2 Faster R-CNN Feature: paper 0.549 file 0.5494
+[PASS] Table 2 Faster R-CNN Late: paper 0.514 file 0.5139
+[PASS] Table 2 YOLOv5 RGB: paper 0.541 file 0.5406
+[PASS] Table 2 YOLOv5 NIR: paper 0.495 file 0.4953
+[PASS] Table 2 YOLOv5 Input: paper 0.553 file 0.5530
+[PASS] Table 2 YOLOv5 Feature: paper 0.547 file 0.5465
+[PASS] Table 2 YOLOv5 Late: paper 0.522 file 0.5224
+[PASS] Table 2 RetinaNet RGB: paper 0.469 file 0.4686
+[PASS] Table 2 RetinaNet NIR: paper 0.424 file 0.4236
+[PASS] Table 2 RetinaNet Input: paper 0.469 file 0.4692
+[PASS] Table 2 RetinaNet Feature: paper 0.526 file 0.5256
+[PASS] Table 2 RetinaNet Late: paper 0.446 file 0.4460
+[PASS] Table 2 FCOS RGB: paper 0.393 file 0.3931
+[PASS] Table 2 FCOS NIR: paper 0.293 file 0.2929
+[PASS] Table 2 FCOS Input: paper 0.504 file 0.5044
+[PASS] Table 2 FCOS Feature: paper 0.529 file 0.5286
+[PASS] Table 2 FCOS Late: paper 0.306 file 0.3059
+[PASS] Table 2 Deformable DETR RGB: paper 0.244 file 0.2444
+[PASS] Table 2 Deformable DETR NIR: paper 0.193 file 0.1926
+[PASS] Table 2 Deformable DETR Input: paper 0.166 file 0.1659
+[PASS] Table 2 Deformable DETR Feature: paper 0.482 file 0.4820
+[PASS] Table 2 Deformable DETR Late: paper 0.221 file 0.2214
+[PASS] Table 3 YOLO26-n RGB mAP50: paper 0.484 +- 0.007; recomputed 0.4845 +- 0.0067
+[PASS] Table 3 YOLO26-n RGB mAP50-95: paper 0.354
+[PASS] Table 3 YOLO26-n RGB params/GFLOPs: paper 2.38M 5.2G; file 2.38M 5.2G
+[PASS] Table 3 YOLO26-n RGB latency vs github/results/summary.json: paper 3.8/15.8 ms; file 3.78/15.8 ms
+[PASS] Table 3 YOLO26-n 4-channel mAP50: paper 0.480 +- 0.003; recomputed 0.4802 +- 0.0027
+[PASS] Table 3 YOLO26-n 4-channel mAP50-95: paper 0.349
+[PASS] Table 3 YOLO26-n 4-channel delta vs RGB: paper −0.004 [−0.027, +0.019]; recomputed -0.0043 [-0.0273, +0.0187]
+[PASS] Table 3 YOLO26-n 4-channel params/GFLOPs: paper 2.38M 5.2G; file 2.38M 5.2G
+[PASS] Table 3 YOLO26-n 4-channel latency vs github/results/summary.json: paper 4.0/16.1 ms; file 4.02/16.1 ms
+[PASS] Table 3 YOLO26-n ACM mAP50: paper 0.493 +- 0.002; recomputed 0.4930 +- 0.0020
+[PASS] Table 3 YOLO26-n ACM mAP50-95: paper 0.359
+[PASS] Table 3 YOLO26-n ACM delta vs RGB: paper +0.008 [−0.012, +0.029]; recomputed +0.0085 [-0.0119, +0.0289]
+[PASS] Table 3 YOLO26-n ACM params/GFLOPs: paper 2.66M 6.2G; file 2.66M 6.2G
+[PASS] Table 3 YOLO26-n ACM latency vs github/results/summary.json: paper 4.7/17.9 ms; file 4.74/17.9 ms
+[PASS] Table 3 YOLO26-n Joint (on RGB) mAP50: paper 0.492 +- 0.006; recomputed 0.4923 +- 0.0056
+[PASS] Table 3 YOLO26-n Joint (on RGB) mAP50-95: paper 0.363
+[PASS] Table 3 YOLO26-n Joint (on RGB) delta vs RGB: paper +0.008 [−0.018, +0.034]; recomputed +0.0078 [-0.0182, +0.0338]
+[PASS] Table 3 YOLO26-n Joint (on RGB) params/GFLOPs: paper 2.38M 5.2G; file 2.38M 5.2G
+[PASS] Table 3 YOLO26-n Joint (on RGB) latency vs github/results/summary.json: paper 3.8/16.0 ms; file 3.78/16.0 ms
+[PASS] Table 3 YOLO26-n CFT mAP50: paper 0.480 +- 0.007; recomputed 0.4803 +- 0.0073
+[PASS] Table 3 YOLO26-n CFT mAP50-95: paper 0.348
+[PASS] Table 3 YOLO26-n CFT delta vs RGB: paper −0.004 [−0.024, +0.016]; recomputed -0.0042 [-0.0241, +0.0157]
+[PASS] Table 3 YOLO26-n CFT params/GFLOPs: paper 3.42M 6.2G; file 3.42M 6.2G
+[PASS] Table 3 YOLO26-n CFT latency vs github/results/summary.json: paper 5.0/19.1 ms; file 4.99/19.1 ms
+[PASS] Table 3 YOLO26-n Gated ACM mAP50: paper 0.484 +- 0.010; recomputed 0.4840 +- 0.0099
+[PASS] Table 3 YOLO26-n Gated ACM mAP50-95: paper 0.352
+[PASS] Table 3 YOLO26-n Gated ACM delta vs RGB: paper −0.001 [−0.032, +0.031]; recomputed -0.0005 [-0.0323, +0.0313]
+[PASS] Table 3 YOLO26-n Gated ACM params/GFLOPs: paper 2.67M 6.2G; file 2.67M 6.2G
+[PASS] Table 3 YOLO26-n Gated ACM latency vs github/results/summary.json: paper 4.9/18.2 ms; file 4.86/18.2 ms
+[PASS] Table 3 YOLO26-n Luminance control mAP50: paper 0.479 +- 0.013; recomputed 0.4793 +- 0.0134
+[PASS] Table 3 YOLO26-n Luminance control mAP50-95: paper 0.347
+[PASS] Table 3 YOLO26-n Luminance control delta vs RGB: paper −0.005 [−0.044, +0.034]; recomputed -0.0052 [-0.0444, +0.0340]
+[PASS] Table 3 YOLO26-n Luminance control params/GFLOPs: paper 2.66M 6.2G; file 2.66M 6.2G
+[PASS] Table 3 YOLO26-n Luminance control latency vs github/results/summary.json: paper 4.7/18.5 ms; file 4.73/18.5 ms
+[PASS] Table 3 YOLO26-s RGB mAP50: paper 0.545 +- 0.006; recomputed 0.5447 +- 0.0065
+[PASS] Table 3 YOLO26-s RGB mAP50-95: paper 0.412
+[PASS] Table 3 YOLO26-s RGB params/GFLOPs: paper 9.47M 20.5G; file 9.47M 20.5G
+[PASS] Table 3 YOLO26-s RGB latency vs github/results/summary.json: paper 3.8/30.7 ms; file 3.81/30.7 ms
+[PASS] Table 3 YOLO26-s 4-channel mAP50: paper 0.543 +- 0.002; recomputed 0.5430 +- 0.0025
+[PASS] Table 3 YOLO26-s 4-channel mAP50-95: paper 0.408
+[PASS] Table 3 YOLO26-s 4-channel delta vs RGB: paper −0.002 [−0.018, +0.015]; recomputed -0.0017 [-0.0179, +0.0146]
+[PASS] Table 3 YOLO26-s 4-channel params/GFLOPs: paper 9.47M 20.6G; file 9.47M 20.6G
+[PASS] Table 3 YOLO26-s 4-channel latency vs github/results/summary.json: paper 4.1/31.8 ms; file 4.14/31.8 ms
+[PASS] Table 3 YOLO26-s ACM mAP50: paper 0.544 +- 0.007; recomputed 0.5436 +- 0.0069
+[PASS] Table 3 YOLO26-s ACM mAP50-95: paper 0.408
+[PASS] Table 3 YOLO26-s ACM delta vs RGB: paper −0.001 [−0.033, +0.030]; recomputed -0.0010 [-0.0326, +0.0305]
+[PASS] Table 3 YOLO26-s ACM params/GFLOPs: paper 10.60M 24.5G; file 10.60M 24.5G
+[PASS] Table 3 YOLO26-s ACM latency vs github/results/summary.json: paper 4.8/38.3 ms; file 4.76/38.3 ms
+[PASS] Table 3 YOLO26-s Joint (on RGB) mAP50: paper 0.538 +- 0.008; recomputed 0.5376 +- 0.0078
+[PASS] Table 3 YOLO26-s Joint (on RGB) mAP50-95: paper 0.406
+[PASS] Table 3 YOLO26-s Joint (on RGB) delta vs RGB: paper −0.007 [−0.042, +0.028]; recomputed -0.0071 [-0.0419, +0.0277]
+[PASS] Table 3 YOLO26-s Joint (on RGB) params/GFLOPs: paper 9.47M 20.5G; file 9.47M 20.5G
+[PASS] Table 3 YOLO26-s Joint (on RGB) latency vs github/results/summary.json: paper 3.7/31.5 ms; file 3.74/31.5 ms
+[PASS] Table 3 YOLO26-s CFT mAP50: paper 0.540 +- 0.005; recomputed 0.5404 +- 0.0051
+[PASS] Table 3 YOLO26-s CFT mAP50-95: paper 0.404
+[PASS] Table 3 YOLO26-s CFT delta vs RGB: paper −0.004 [−0.011, +0.003]; recomputed -0.0043 [-0.0110, +0.0025]
+[PASS] Table 3 YOLO26-s CFT params/GFLOPs: paper 13.49M 24.3G; file 13.49M 24.3G
+[PASS] Table 3 YOLO26-s Gated ACM mAP50: paper 0.533 +- 0.011; recomputed 0.5328 +- 0.0109
+[PASS] Table 3 YOLO26-s Gated ACM mAP50-95: paper 0.397
+[PASS] Table 3 YOLO26-s Gated ACM delta vs RGB: paper −0.012 [−0.053, +0.029]; recomputed -0.0119 [-0.0527, +0.0288]
+[PASS] Table 3 YOLO26-s Gated ACM params/GFLOPs: paper 10.61M 24.5G; file 10.61M 24.5G
+[PASS] Table 3 YOLO26-s Gated ACM latency vs github/results/summary.json: paper 4.8/38.3 ms; file 4.80/38.3 ms
+[PASS] Table 3 YOLO26-s Luminance control mAP50: paper 0.525 +- 0.005; recomputed 0.5254 +- 0.0050
+[PASS] Table 3 YOLO26-s Luminance control mAP50-95: paper 0.395
+[PASS] Table 3 YOLO26-s Luminance control delta vs RGB: paper −0.019 [−0.040, +0.002]; recomputed -0.0192 [-0.0405, +0.0020]
+[PASS] Table 3 YOLO26-s Luminance control params/GFLOPs: paper 10.60M 24.5G; file 10.60M 24.5G
+[PASS] Table 3 YOLO26-s Luminance control latency vs github/results/summary.json: paper 4.7/38.0 ms; file 4.71/38.0 ms
+[PASS] Table 3 YOLO26-m RGB mAP50: paper 0.575 +- 0.002; recomputed 0.5747 +- 0.0021
+[PASS] Table 3 YOLO26-m RGB mAP50-95: paper 0.441
+[PASS] Table 3 YOLO26-m RGB params/GFLOPs: paper 20.36M 67.9G; file 20.36M 67.9G
+[PASS] Table 3 YOLO26-m RGB latency vs github/results/summary.json: paper 4.1/79.5 ms; file 4.07/79.5 ms
+[PASS] Table 3 YOLO26-m 4-channel mAP50: paper 0.575 +- 0.003; recomputed 0.5755 +- 0.0033
+[PASS] Table 3 YOLO26-m 4-channel mAP50-95: paper 0.438
+[PASS] Table 3 YOLO26-m 4-channel delta vs RGB: paper +0.001 [−0.006, +0.007]; recomputed +0.0008 [-0.0055, +0.0072]
+[PASS] Table 3 YOLO26-m 4-channel params/GFLOPs: paper 20.36M 68.0G; file 20.36M 68.0G
+[PASS] Table 3 YOLO26-m 4-channel latency vs github/results/summary.json: paper 4.3/82.6 ms; file 4.34/82.6 ms
+[PASS] Table 3 YOLO26-m ACM mAP50: paper 0.578 +- 0.009; recomputed 0.5777 +- 0.0094
+[PASS] Table 3 YOLO26-m ACM mAP50-95: paper 0.440
+[PASS] Table 3 YOLO26-m ACM delta vs RGB: paper +0.003 [−0.023, +0.029]; recomputed +0.0030 [-0.0232, +0.0292]
+[PASS] Table 3 YOLO26-m ACM params/GFLOPs: paper 23.10M 82.5G; file 23.10M 82.5G
+[PASS] Table 3 YOLO26-m ACM latency vs github/results/summary.json: paper 5.0/103.1 ms; file 5.04/103.1 ms
+[PASS] Table 3 YOLO26-m Joint (on RGB) mAP50: paper 0.569 +- 0.005; recomputed 0.5695 +- 0.0053
+[PASS] Table 3 YOLO26-m Joint (on RGB) mAP50-95: paper 0.434
+[PASS] Table 3 YOLO26-m Joint (on RGB) delta vs RGB: paper −0.005 [−0.016, +0.006]; recomputed -0.0052 [-0.0159, +0.0055]
+[PASS] Table 3 YOLO26-m Joint (on RGB) params/GFLOPs: paper 20.36M 67.9G; file 20.36M 67.9G
+[PASS] Table 3 YOLO26-m Joint (on RGB) latency vs github/results/summary.json: paper 4.1/73.7 ms; file 4.07/73.7 ms
+[PASS] Table 3 YOLO26-m CFT mAP50: paper 0.570 +- 0.004; recomputed 0.5705 +- 0.0040
+[PASS] Table 3 YOLO26-m CFT mAP50-95: paper 0.439
+[PASS] Table 3 YOLO26-m CFT delta vs RGB: paper −0.004 [−0.015, +0.007]; recomputed -0.0042 [-0.0153, +0.0068]
+[PASS] Table 3 YOLO26-m CFT params/GFLOPs: paper 28.81M 81.1G; file 28.81M 81.1G
+[PASS] Table 3 YOLO26-m CFT latency vs github/results/summary.json: paper 5.4/94.1 ms; file 5.39/94.1 ms
+[PASS] Table 3 YOLO26-m Gated ACM mAP50: paper 0.568 +- 0.005; recomputed 0.5683 +- 0.0047
+[PASS] Table 3 YOLO26-m Gated ACM mAP50-95: paper 0.432
+[PASS] Table 3 YOLO26-m Gated ACM params/GFLOPs: paper 23.10M 82.5G; file 23.10M 82.5G
+[PASS] Table 3 YOLO26-m Gated ACM latency vs github/results/summary.json: paper 5.3/96.7 ms; file 5.25/96.7 ms
+[PASS] Table 3 YOLO26-m Luminance control mAP50: paper 0.567 +- 0.009; recomputed 0.5671 +- 0.0089
+[PASS] Table 3 YOLO26-m Luminance control mAP50-95: paper 0.432
+[PASS] Table 3 YOLO26-m Luminance control delta vs RGB: paper −0.008 [−0.026, +0.010]; recomputed -0.0076 [-0.0255, +0.0103]
+[PASS] Table 3 YOLO26-m Luminance control params/GFLOPs: paper 23.10M 82.5G; file 23.10M 82.5G
+[PASS] Table 3 YOLO26-m Luminance control latency vs github/results/summary.json: paper 5.0/89.1 ms; file 5.03/89.1 ms
+[PASS] Table 3 YOLO26-l RGB mAP50: paper 0.578 +- 0.003; recomputed 0.5781 +- 0.0026
+[PASS] Table 3 YOLO26-l RGB mAP50-95: paper 0.446
+[PASS] Table 3 YOLO26-l RGB params/GFLOPs: paper 24.75M 86.1G; file 24.75M 86.1G
+[PASS] Table 3 YOLO26-l RGB latency vs github/results/summary.json: paper 4.9/103.7 ms; file 4.91/103.7 ms
+[PASS] Table 3 YOLO26-l Joint (on RGB) mAP50: paper 0.575 +- 0.006; recomputed 0.5748 +- 0.0063
+[PASS] Table 3 YOLO26-l Joint (on RGB) mAP50-95: paper 0.443
+[PASS] Table 3 YOLO26-l Joint (on RGB) delta vs RGB: paper −0.003 [−0.013, +0.006]; recomputed -0.0032 [-0.0125, +0.0061]
+[PASS] Table 3 YOLO26-l Joint (on RGB) params/GFLOPs: paper 24.75M 86.1G; file 24.75M 86.1G
+[PASS] Table 3 YOLO26-l Joint (on RGB) latency vs github/results/summary.json: paper 5.0/103.7 ms; file 5.01/103.7 ms
+[PASS] Table 3 RT-DETR-L RGB mAP50: paper 0.591 +- 0.008; recomputed 0.5908 +- 0.0075
+[PASS] Table 3 RT-DETR-L RGB mAP50-95: paper 0.446
+[PASS] Table 3 RT-DETR-L RGB params/GFLOPs: paper 32.00M 103.5G; file 32.00M 103.5G
+[PASS] Table 3 RT-DETR-L RGB latency vs github/results/summary.json: paper 8.7/162.8 ms; file 8.67/162.8 ms
+[PASS] Table 3 RT-DETR-L 4-channel mAP50: paper 0.580 +- 0.006; recomputed 0.5801 +- 0.0063
+[PASS] Table 3 RT-DETR-L 4-channel mAP50-95: paper 0.438
+[PASS] Table 3 RT-DETR-L 4-channel delta vs RGB: paper −0.011 [−0.042, +0.021]; recomputed -0.0107 [-0.0425, +0.0210]
+[PASS] Table 3 RT-DETR-L 4-channel params/GFLOPs: paper 32.00M 103.5G; file 32.00M 103.5G
+[PASS] Table 3 RT-DETR-L 4-channel latency vs github/results/summary.json: paper 8.8/154.2 ms; file 8.84/154.2 ms
+[PASS] Table 3 RT-DETR-L Joint (on RGB) mAP50: paper 0.585 +- 0.005; recomputed 0.5845 +- 0.0049
+[PASS] Table 3 RT-DETR-L Joint (on RGB) mAP50-95: paper 0.443
+[PASS] Table 3 RT-DETR-L Joint (on RGB) delta vs RGB: paper −0.006 [−0.035, +0.022]; recomputed -0.0063 [-0.0349, +0.0223]
+[PASS] Table 3 RT-DETR-L Joint (on RGB) params/GFLOPs: paper 32.00M 103.5G; file 32.00M 103.5G
+[PASS] Table 3 RT-DETR-L Joint (on RGB) latency vs github/results/summary.json: paper 8.7/162.8 ms; file 8.67/162.8 ms
+[PASS] Table 3 RT-DETR-L x2 late fusion mAP50: paper 0.570 +- 0.006; file 0.5699 +- 0.0061
+[PASS] Table 3 late fusion mAP50-95: paper 0.435
+[PASS] Table 3 late fusion delta: paper −0.021 [−0.027, −0.015]; recomputed -0.0209 [-0.0269, -0.0150]
+[PASS] Table 3 parsed rows (26 expected: 7+7+7+2+3, plus the late-fusion row): parsed 26
+[PASS] Table 4 YOLO26-n RGB mAP50: paper 0.569; recomputed 0.5691
+[PASS] Table 4 YOLO26-n SWIR delta (+significance mark): paper −0.078*; recomputed -0.0776 [-0.104, -0.051] significant=True
+[PASS] Table 4 YOLO26-n 4-channel delta (+significance mark): paper −0.010; recomputed -0.0100 [-0.025, +0.005] significant=False
+[PASS] Table 4 YOLO26-n ACM delta (+significance mark): paper −0.001; recomputed -0.0007 [-0.049, +0.048] significant=False
+[PASS] Table 4 YOLO26-n Late delta (+significance mark): paper −0.002; recomputed -0.0023 [-0.012, +0.007] significant=False
+[PASS] Table 4 YOLO26-s RGB mAP50: paper 0.640; recomputed 0.6402
+[PASS] Table 4 YOLO26-s SWIR delta (+significance mark): paper −0.058*; recomputed -0.0576 [-0.101, -0.014] significant=True
+[PASS] Table 4 YOLO26-s 4-channel delta (+significance mark): paper −0.001; recomputed -0.0008 [-0.028, +0.026] significant=False
+[PASS] Table 4 YOLO26-s ACM delta (+significance mark): paper +0.002; recomputed +0.0023 [-0.030, +0.035] significant=False
+[PASS] Table 4 YOLO26-s Late delta (+significance mark): paper −0.012*; recomputed -0.0123 [-0.019, -0.005] significant=True
+[PASS] Table 4 YOLO26-m RGB mAP50: paper 0.690; recomputed 0.6896
+[PASS] Table 4 YOLO26-m SWIR delta (+significance mark): paper −0.079*; recomputed -0.0788 [-0.134, -0.024] significant=True
+[PASS] Table 4 YOLO26-m 4-channel delta (+significance mark): paper −0.027; recomputed -0.0270 [-0.089, +0.035] significant=False
+[PASS] Table 4 YOLO26-m ACM delta (+significance mark): paper −0.027; recomputed -0.0273 [-0.092, +0.038] significant=False
+[PASS] Table 4 YOLO26-m Late delta (+significance mark): paper −0.011*; recomputed -0.0112 [-0.020, -0.002] significant=True
+[PASS] Table 4 YOLO26-s, official RGB mAP50: paper 0.853; recomputed 0.8529
+[PASS] Table 4 YOLO26-s, official SWIR delta (+significance mark): paper −0.048*; recomputed -0.0482 [-0.074, -0.022] significant=True
+[PASS] Table 4 YOLO26-s, official Late delta (+significance mark): paper −0.010*; recomputed -0.0100 [-0.020, -0.001] significant=True
+[PASS] Table 5 YOLO26-n GFLOPs: paper 5.2; file 5.2
+[PASS] Table 5 YOLO26-n validation RGB (+significance mark): paper 0.445*; recomputed 0.4454, diff to best -0.0989 [-0.1145, -0.0834]
+[PASS] Table 5 YOLO26-n validation NIR (+significance mark): paper 0.405*; recomputed 0.4051, diff to best -0.0932 [-0.1089, -0.0776]
+[PASS] Table 5 YOLO26-n test RGB: paper 0.492; recomputed 0.4923
+[PASS] Table 5 YOLO26-n test NIR: paper 0.455; recomputed 0.4551
+[PASS] Table 5 YOLO26-s GFLOPs: paper 20.5; file 20.5
+[PASS] Table 5 YOLO26-s validation RGB (+significance mark): paper 0.484*; recomputed 0.4840, diff to best -0.0603 [-0.0797, -0.0409]
+[PASS] Table 5 YOLO26-s validation NIR (+significance mark): paper 0.454*; recomputed 0.4543, diff to best -0.0441 [-0.0674, -0.0208]
+[PASS] Table 5 YOLO26-s test RGB: paper 0.538; recomputed 0.5376
+[PASS] Table 5 YOLO26-s test NIR: paper 0.500; recomputed 0.4997
+[PASS] Table 5 YOLO26-m GFLOPs: paper 67.9; file 67.9
+[PASS] Table 5 YOLO26-m validation RGB (+significance mark): paper 0.517*; recomputed 0.5172, diff to best -0.0271 [-0.0457, -0.0085]
+[PASS] Table 5 YOLO26-m validation NIR (+significance mark): paper 0.477*; recomputed 0.4767, diff to best -0.0216 [-0.0282, -0.0151]
+[PASS] Table 5 YOLO26-m test RGB: paper 0.569; recomputed 0.5695
+[PASS] Table 5 YOLO26-m test NIR: paper 0.530; recomputed 0.5304
+[PASS] Table 5 YOLO26-l GFLOPs: paper 86.1; file 86.1
+[PASS] Table 5 YOLO26-l validation RGB (+significance mark): paper 0.537; recomputed 0.5374, diff to best -0.0069 [-0.0145, +0.0007]
+[PASS] Table 5 YOLO26-l validation NIR (+significance mark): paper 0.492; recomputed 0.4925, diff to best -0.0059 [-0.0209, +0.0091]
+[PASS] Table 5 YOLO26-l test RGB: paper 0.575; recomputed 0.5748
+[PASS] Table 5 YOLO26-l test NIR: paper 0.544; recomputed 0.5436
+[PASS] Table 5 RT-DETR-L GFLOPs: paper 103.5; file 103.5
+[PASS] Table 5 RT-DETR-L validation RGB (+significance mark): paper 0.544; recomputed 0.5443, diff to best +0.0000 [+0.0000, +0.0000]
+[PASS] Table 5 RT-DETR-L validation NIR (+significance mark): paper 0.498; recomputed 0.4984, diff to best +0.0000 [+0.0000, +0.0000]
+[PASS] Table 5 RT-DETR-L test RGB: paper 0.585; recomputed 0.5845
+[PASS] Table 5 RT-DETR-L test NIR: paper 0.552; recomputed 0.5520
+[PASS] Selection rule picks YOLO26-l: candidates not significantly below the best on both bands: [(86.1298688, 'yolo26l'), (103.4685952, 'rtdetr-l')]
+[PASS] Fig. 3: designs above RGB per condition (fog, low light, rain, snow): paper 4,6,6,4 of 10; recomputed [4, 6, 6, 4] of 10
+[PASS] Sect. 5.3: paired intervals excluding zero: paper 3 of 40; recomputed 3 of 40: [('yolo26n 4-channel', 'rain', 0.022), ('yolo26n ACM', 'snow', -0.012), ('yolo26s joint', 'snow', 0.031)]
+[PASS] Abstract: NIR-design differences span -0.012 to +0.008: recomputed -0.0119 to +0.0085 (luminance control excluded: it has no NIR)
+[PASS] Sect. 5.6 / abstract: selected model test mAP50: recomputed RGB 0.5748+-0.0063, NIR 0.5436+-0.0039
+[PASS] Sect. 5.6 per-condition mAP50 on RGB: paper [0.601, 0.596, 0.642, 0.379]; recomputed [0.601, 0.596, 0.642, 0.379]
+[PASS] Sect. 5.6 per-condition mAP50 on NIR: paper [0.573, 0.567, 0.607, 0.333]; recomputed [0.573, 0.567, 0.607, 0.333]
+[PASS] Sect. 5.6: within 0.010 and 0.008 of joint RT-DETR-L: from raw per-seed values
+[PASS] Sect. 5.6: 83% of joint RT-DETR-L GFLOPs: 83.2%
+[PASS] Sect. 5.6: 37% of RT-DETR-X (232 GFLOPs): 37.1% (232.4 from tests/stage1_model_sizes.txt)
+[PASS] Sect. 5.2: late fusion image / scene bootstrap intervals: file image [-0.0238, -0.0123] scene [-0.0234, -0.0134]
+[PASS] Sect. 5.6: 64% of joint RT-DETR-L CPU latency: 63.7% from github/results/summary.json (103.7 / 162.8 ms)
+[PASS] Sect. 3: RASMD split sizes 3,245 / 548 / 925: manifest {'train': 3245, 'val': 548, 'test': 925}
+[PASS] Sect. 3: RASMD test has 40 rain and 38 snow images: {'clear': 847, 'rain': 40, 'snow': 38}
+[PASS] Sect. 3: 105 stretches; 145 of 944 official test frames above 0.95; 2 remain: manifest 105, {'official_split_test_to_train_max_corr_pct50_90': [0.897, 0.959], 'official_split_test_frames_corr_gt_0.95': 145, 'official_test_n': 944, 'new_split_test_to_train_max_corr_pct50_90': [0.806, 0.9], 'new_split_test_frames_corr_gt_0.95': 2, 'new_test_n': 925}
+[PASS] Sect. 6: RGB reaches 0.609 at its own threshold (seed 42 sweep): 0.6089
+[PASS] Sect. 5.4: ACM |gamma| ranges 0.12 to 0.20: recomputed 0.120 to 0.201 over 27 values
+[PASS] Sect. 5.4: CFT |gamma| stays at or below 0.01 (at the paper's precision): max 0.0103
+[PASS] Sect. 5.4: illumination gate w >= 0.99 in every condition: min per-run per-condition mean 0.9907
+[PASS] Sect. 5.4: luminance control trails RGB by 0.005 to 0.019: recomputed [-0.0052, -0.0192, -0.0076]
+[PASS] Sect. 5.4: ACM with NIR beats the luminance control by 0.011 to 0.018: recomputed [0.0137, 0.0182, 0.0106]
+[PASS] Sect. 5.4: significant for YOLO26-s, [+0.006, +0.031]: recomputed [+0.0056, +0.0307]
+[PASS] Sect. 5.4: not significant for YOLO26-n and -m: [(-0.023, 0.05), (-0.02, 0.041)]

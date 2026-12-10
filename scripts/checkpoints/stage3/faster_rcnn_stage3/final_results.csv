@@ -1,0 +1,2 @@
+model,fusion_type,precision,recall,f1,mAP50,mAP50_95
+faster_rcnn,feature_level,0.519940,0.517708,0.518821,0.422604,0.271728

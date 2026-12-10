@@ -1,0 +1,29 @@
+# Versions below are the ones installed in the environment that produced the paper
+# (Python 3.11.15, Linux, NVIDIA RTX 5000 Ada 32 GB, torch 2.13.0+cu130).
+# They were read from that environment; nothing was upgraded or changed while preparing this repository.
+# If the default torch wheel does not match your CUDA driver, install torch/torchvision first
+# (https://pytorch.org/get-started/locally/) and then the rest.
+
+# --- needed for the pipeline behind Tables 3-5 and the figures ---
+torch==2.13.0
+torchvision==0.28.0
+ultralytics==8.4.95        # YOLO26 / RT-DETR; the 4-channel patch and the data-loader seed fix in
+                           # scripts/scripts/train_single_model.py were written against this exact version
+ultralytics-thop==2.0.20   # imported as `thop` (GFLOPs with the true number of input channels)
+numpy==2.4.6
+opencv-python==4.13.0.92
+pycocotools==2.0.11
+matplotlib==3.11.0
+PyYAML==6.0.3
+pillow==10.4.0
+
+# --- only for the Stage 1 development-study scripts (Faster R-CNN, RetinaNet, FCOS, Deformable DETR) ---
+transformers==5.13.0
+
+# --- tests ---
+pytest==9.1.1
+
+# Known environment quirk (not changed): the original environment also has torchaudio==2.6.0+cu124 next to
+# torch 2.13.0, which does not load; `import transformers` then fails. scripts/scripts/stage1_late_fusion.py
+# disables torchaudio before importing transformers; scripts/scripts/evaluate_all_stages.py does not and
+# fails to import there (see docs/VALIDATION_REPORT.md). Removing torchaudio from the environment avoids it.

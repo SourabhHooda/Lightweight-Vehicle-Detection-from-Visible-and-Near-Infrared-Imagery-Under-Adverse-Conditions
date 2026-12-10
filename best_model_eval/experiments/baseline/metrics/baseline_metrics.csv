@@ -1,0 +1,6 @@
+component,epoch,precision,recall,mAP50,mAP50_95,F1,training_time_sec,training_time_hr
+rgb_stream_best,43,0.59999,0.59557,0.61487,0.46655,0.59780,3838.91,1.0664
+rgb_stream_final,70,0.49086,0.63798,0.60335,0.46209,0.55531,6236.47,1.7324
+ir_stream_best,40,0.72211,0.53231,0.56895,0.41860,0.61289,3536.34,0.9823
+ir_stream_final,70,0.59678,0.51916,0.54888,0.40425,0.55523,6182.40,1.7173
+wbf_late_fusion_script_eval,n/a,0.65527,0.52672,0.44920,0.35127,0.58401,,

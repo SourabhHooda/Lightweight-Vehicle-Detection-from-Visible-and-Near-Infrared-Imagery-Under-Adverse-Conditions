@@ -1,0 +1,21 @@
+cff-version: 1.2.0
+message: "If you use this code or the annotations, please cite it as below."
+title: "Lightweight vehicle detection from visible and near-infrared imagery under adverse conditions: code, annotations and results"
+version: 1.0.0
+license: MIT
+repository-code: "https://github.com/SourabhHooda/Lightweight-Vehicle-Detection-from-Visible-and-Near-Infrared-Imagery-Under-Adverse-Conditions"
+authors:
+  - name: "Sourabh"
+    affiliation: "School of Artificial Intelligence, Bennett University, Greater Noida, India"
+  - family-names: "Dhillon"
+    given-names: "Deepak"
+    affiliation: "School of Artificial Intelligence, Bennett University, Greater Noida, India"
+  - family-names: "Pawar"
+    given-names: "Abhishek"
+    affiliation: "School of Artificial Intelligence, Bennett University, Greater Noida, India"
+keywords:
+  - object detection
+  - near-infrared
+  - sensor fusion
+  - adverse weather
+  - IDD-AW

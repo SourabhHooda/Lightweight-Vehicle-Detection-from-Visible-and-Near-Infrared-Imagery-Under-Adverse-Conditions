@@ -1,0 +1,11 @@
+true/pred,autorickshaw,bicycle,bus,car,caravan,motorcycle,trailer,truck,vehicle_fallback,background
+autorickshaw,77,0,1,2,0,0,0,2,22,8
+bicycle,0,0,0,0,0,0,0,0,0,0
+bus,0,0,48,3,0,0,0,0,10,6
+car,4,0,4,1002,0,0,0,3,161,52
+caravan,0,0,0,4,0,0,0,0,0,0
+motorcycle,0,0,0,2,0,378,0,0,13,377
+trailer,0,0,0,0,0,0,0,0,0,0
+truck,10,0,7,18,0,0,0,89,22,17
+vehicle_fallback,13,0,12,114,0,12,0,19,801,1346
+background,13,2,6,90,0,186,0,17,1656,0

@@ -1,0 +1,118 @@
+{
+ "yolov5xu-dual_seed42@stage1dual": {
+  "launched_on": "sourabh",
+  "finished_on": "sourabh"
+ },
+ "rtdetr-x-dual_seed0@stage1dual": {
+  "launched_on": "deepak",
+  "finished_on": "deepak"
+ },
+ "rtdetr-l_joint_seed42@iddaw": {
+  "launched_on": "deepak",
+  "finished_on": "deepak"
+ },
+ "yolo26l_joint_seed42@iddaw": {
+  "launched_on": "sourabh",
+  "finished_on": "sourabh"
+ },
+ "yolo26l_rgb_seed42@iddaw": {
+  "launched_on": "sourabh",
+  "finished_on": "sourabh"
+ },
+ "yolo26m_nir_seed42@iddaw": {
+  "launched_on": "deepak",
+  "finished_on": "deepak"
+ },
+ "yolo26s_nir_seed42@iddaw": {
+  "launched_on": "deepak",
+  "finished_on": "deepak"
+ },
+ "yolo26m_joint_seed42@rasmd": {
+  "launched_on": "sourabh",
+  "finished_on": "sourabh"
+ },
+ "yolo26s_joint_seed42@rasmd": {
+  "launched_on": "deepak",
+  "finished_on": "deepak"
+ },
+ "yolo26n_nir_seed42@iddaw": {
+  "launched_on": "deepak",
+  "finished_on": "deepak"
+ },
+ "yolo26n_joint_seed42@rasmd": {
+  "launched_on": "deepak",
+  "finished_on": "deepak"
+ },
+ "rtdetr-l_joint_seed7@iddaw": {
+  "launched_on": "sourabh",
+  "finished_on": "sourabh"
+ },
+ "yolo26n_nir_seed7@iddaw": {
+  "launched_on": "sourabh",
+  "finished_on": "sourabh"
+ },
+ "yolo26l_joint_seed7@iddaw": {
+  "launched_on": "deepak",
+  "finished_on": "deepak"
+ },
+ "yolo26n_joint_seed7@rasmd": {
+  "launched_on": "sourabh",
+  "finished_on": "sourabh"
+ },
+ "yolo26s_nir_seed7@iddaw": {
+  "launched_on": "deepak",
+  "finished_on": "deepak"
+ },
+ "yolo26n_nir_seed123@iddaw": {
+  "launched_on": "sourabh",
+  "finished_on": "sourabh"
+ },
+ "yolo26s_joint_seed7@rasmd": {
+  "launched_on": "deepak",
+  "finished_on": "deepak"
+ },
+ "yolo26n_joint_seed123@rasmd": {
+  "launched_on": "sourabh",
+  "finished_on": "sourabh"
+ },
+ "yolo26s_nir_seed123@iddaw": {
+  "launched_on": "deepak",
+  "finished_on": "deepak"
+ },
+ "yolo26l_rgb_seed7@iddaw": {
+  "launched_on": "sourabh",
+  "finished_on": "sourabh"
+ },
+ "yolo26m_nir_seed7@iddaw": {
+  "launched_on": "deepak",
+  "finished_on": "deepak"
+ },
+ "rtdetr-l_joint_seed123@iddaw": {
+  "launched_on": "deepak",
+  "finished_on": "deepak"
+ },
+ "yolo26s_joint_seed123@rasmd": {
+  "launched_on": "deepak",
+  "finished_on": "deepak"
+ },
+ "yolo26m_joint_seed7@rasmd": {
+  "launched_on": "sourabh",
+  "finished_on": "sourabh"
+ },
+ "yolo26m_nir_seed123@iddaw": {
+  "launched_on": "deepak",
+  "finished_on": "deepak"
+ },
+ "yolo26l_joint_seed123@iddaw": {
+  "launched_on": "deepak",
+  "finished_on": "deepak"
+ },
+ "yolo26l_rgb_seed123@iddaw": {
+  "launched_on": "sourabh",
+  "finished_on": "sourabh"
+ },
+ "yolo26m_joint_seed123@rasmd": {
+  "launched_on": "sourabh",
+  "finished_on": "sourabh"
+ }
+}

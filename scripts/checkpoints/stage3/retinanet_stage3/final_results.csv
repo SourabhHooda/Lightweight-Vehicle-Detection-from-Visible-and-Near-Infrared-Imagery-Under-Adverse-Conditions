@@ -1,0 +1,2 @@
+model,fusion_type,precision,recall,f1,mAP50,mAP50_95
+retinanet,feature_level,0.546584,0.472204,0.506679,0.404679,0.297699

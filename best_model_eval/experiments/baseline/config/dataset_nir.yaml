@@ -1,0 +1,14 @@
+path: /home/faculty1/Sourabh/vehicle/.cache/rtdetr_yolo_nir
+train: train/images
+val: val/images
+nc: 9
+names:
+  - autorickshaw
+  - bicycle
+  - bus
+  - car
+  - caravan
+  - motorcycle
+  - trailer
+  - truck
+  - vehicle_fallback

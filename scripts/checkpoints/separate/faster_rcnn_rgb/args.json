@@ -1,0 +1,32 @@
+{
+  "batch_size": 16,
+  "coco_conf": 0.001,
+  "data": "/home/faculty1/Sourabh/vehicle/scripts/data.yaml",
+  "device": "0",
+  "epochs": 70,
+  "exist_ok": false,
+  "fitness_weights": [
+    0.0,
+    0.0,
+    0.0,
+    1.0
+  ],
+  "gamma": 0.1,
+  "img_size": 640,
+  "log_interval": 50,
+  "lr": 0.005,
+  "min_epochs": 70,
+  "modality": "rgb",
+  "momentum": 0.9,
+  "name": "faster_rcnn_rgb",
+  "output_dir": "/home/faculty1/Sourabh/vehicle/scripts/checkpoints/separate/faster_rcnn_rgb",
+  "patience": 0,
+  "pr_conf": 0.5,
+  "pretrained": true,
+  "restore_best_at_end": false,
+  "seed": 42,
+  "step_size": 15,
+  "weight_decay": 0.0001,
+  "weights": "",
+  "workers": 16
+}

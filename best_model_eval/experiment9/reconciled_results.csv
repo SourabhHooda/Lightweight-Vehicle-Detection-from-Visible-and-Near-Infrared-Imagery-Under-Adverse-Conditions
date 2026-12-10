@@ -1,0 +1,13 @@
+experiment,stream,mAP50,mAP50_95
+full_fine_tune_baseline,rgb,0.591,0.453
+full_fine_tune_baseline,ir,0.540,0.404
+full_fine_tune_baseline,wbf_fused,0.593,0.455
+frozen_backbone_exp7,rgb,0.575,0.440
+frozen_backbone_exp7,ir,0.517,0.380
+frozen_backbone_exp7,wbf_fused,0.572,0.432
+deeper_model_rtdetrx_exp8,rgb,0.592,0.453
+deeper_model_rtdetrx_exp8,ir,0.544,0.401
+deeper_model_rtdetrx_exp8,wbf_fused,0.589,0.451
+gradual_unfreeze_exp9,rgb,0.5917,0.4536
+gradual_unfreeze_exp9,ir,0.5389,0.3971
+gradual_unfreeze_exp9,wbf_fused,0.5887,0.4484

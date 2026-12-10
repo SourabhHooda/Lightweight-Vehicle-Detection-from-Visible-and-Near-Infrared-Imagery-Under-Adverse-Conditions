@@ -1,0 +1,21 @@
+# pipeline outputs and data (see data/README.md and checkpoints/README.md)
+work/
+data/*
+!data/README.md
+predictions/
+runs/
+
+# model weights (downloaded from the release page or by Ultralytics)
+*.pt
+*.pth
+*.onnx
+
+# caches
+__pycache__/
+*.pyc
+*.pkl
+*.cache
+.pytest_cache/
+*.egg-info/
+.ipynb_checkpoints/
+.DS_Store

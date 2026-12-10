@@ -1,0 +1,421 @@
+{
+ "yolo26m_rgb_seed42@iddaw": {
+  "finished_on": "sourabh"
+ },
+ "yolo26m_rgbn_seed42@iddaw": {
+  "finished_on": "sourabh"
+ },
+ "yolo26m-acm_rgbn_seed42@iddaw": {
+  "finished_on": "sourabh"
+ },
+ "yolo26m_joint_seed42@iddaw": {
+  "finished_on": "sourabh"
+ },
+ "yolo26s_rgb_seed42@iddaw": {
+  "finished_on": "sourabh"
+ },
+ "yolo26s_rgbn_seed42@iddaw": {
+  "finished_on": "sourabh"
+ },
+ "yolo26s-acm_rgbn_seed42@iddaw": {
+  "finished_on": "sourabh"
+ },
+ "yolo26s_joint_seed42@iddaw": {
+  "finished_on": "sourabh"
+ },
+ "yolo26n_rgb_seed42@iddaw": {
+  "finished_on": "sourabh"
+ },
+ "yolo26n_rgbn_seed42@iddaw": {
+  "finished_on": "sourabh"
+ },
+ "yolo26n-acm_rgbn_seed42@iddaw": {
+  "finished_on": "sourabh"
+ },
+ "yolo26n_joint_seed42@iddaw": {
+  "finished_on": "sourabh"
+ },
+ "rtdetr-l_rgbn_seed42@iddaw": {
+  "finished_on": "sourabh"
+ },
+ "seed42_rgb@leakfree": {
+  "finished_on": "sourabh"
+ },
+ "seed42_nir@leakfree": {
+  "finished_on": "sourabh"
+ },
+ "yolo26m_rgb_seed42@rasmd": {
+  "finished_on": "sourabh"
+ },
+ "yolo26m_swir_seed42@rasmd": {
+  "finished_on": "sourabh"
+ },
+ "yolo26m_rgbn_seed42@rasmd": {
+  "finished_on": "sourabh"
+ },
+ "yolo26s_rgb_seed42@rasmd": {
+  "finished_on": "sourabh"
+ },
+ "yolo26s_swir_seed42@rasmd": {
+  "finished_on": "sourabh"
+ },
+ "yolo26s_rgbn_seed42@rasmd": {
+  "finished_on": "sourabh"
+ },
+ "yolo26s-acm_rgbn_seed42@rasmd": {
+  "finished_on": "sourabh"
+ },
+ "yolo26n_rgb_seed42@rasmd": {
+  "finished_on": "sourabh"
+ },
+ "yolo26n_swir_seed42@rasmd": {
+  "finished_on": "sourabh"
+ },
+ "yolo26n_rgbn_seed42@rasmd": {
+  "finished_on": "sourabh"
+ },
+ "yolo26n-acm_rgbn_seed42@rasmd": {
+  "finished_on": "sourabh"
+ },
+ "yolo26s_rgb_seed42@rasmd-official": {
+  "finished_on": "sourabh"
+ },
+ "yolo26s_swir_seed42@rasmd-official": {
+  "finished_on": "sourabh"
+ },
+ "yolo26s-cft_rgbn_seed42@iddaw": {
+  "finished_on": "sourabh"
+ },
+ "yolo26n-cft_rgbn_seed42@iddaw": {
+  "finished_on": "sourabh"
+ },
+ "yolo26n-acmia_rgbn_seed42@iddaw": {
+  "finished_on": "sourabh"
+ },
+ "yolo26n-acmlum_rgbn_seed42@iddaw": {
+  "finished_on": "sourabh"
+ },
+ "yolo26n_rgb_seed7@iddaw": {
+  "finished_on": "sourabh"
+ },
+ "yolo26s_rgb_seed7@iddaw": {
+  "finished_on": "deepak"
+ },
+ "yolo26m-acm_rgbn_seed42@rasmd": {
+  "finished_on": "deepak"
+ },
+ "yolo26m-acmia_rgbn_seed42@iddaw": {
+  "launched_on": "sourabh",
+  "finished_on": "sourabh"
+ },
+ "yolo26m-acmlum_rgbn_seed42@iddaw": {
+  "launched_on": "sourabh",
+  "finished_on": "sourabh"
+ },
+ "yolo26s_joint_seed7@iddaw": {
+  "launched_on": "sourabh",
+  "finished_on": "sourabh"
+ },
+ "yolo26s-acmia_rgbn_seed42@iddaw": {
+  "launched_on": "deepak",
+  "finished_on": "deepak"
+ },
+ "yolo26n_rgbn_seed7@iddaw": {
+  "launched_on": "deepak",
+  "finished_on": "deepak"
+ },
+ "yolo26m-cft_rgbn_seed42@iddaw": {
+  "finished_on": "deepak"
+ },
+ "yolo26s-acmlum_rgbn_seed42@iddaw": {
+  "launched_on": "deepak",
+  "finished_on": "deepak"
+ },
+ "yolo26s_rgbn_seed7@iddaw": {
+  "finished_on": "deepak"
+ },
+ "yolo26m_rgb_seed7@iddaw": {
+  "launched_on": "deepak",
+  "finished_on": "deepak"
+ },
+ "yolo26n-acm_rgbn_seed7@iddaw": {
+  "launched_on": "deepak",
+  "finished_on": "deepak"
+ },
+ "yolo26s-acm_rgbn_seed7@iddaw": {
+  "launched_on": "deepak",
+  "finished_on": "deepak"
+ },
+ "yolo26n_joint_seed7@iddaw": {
+  "launched_on": "deepak",
+  "finished_on": "deepak"
+ },
+ "yolo26m_rgbn_seed7@iddaw": {
+  "launched_on": "sourabh",
+  "finished_on": "sourabh"
+ },
+ "yolo26m-acm_rgbn_seed7@iddaw": {
+  "launched_on": "sourabh",
+  "finished_on": "sourabh"
+ },
+ "yolo26m_joint_seed7@iddaw": {
+  "launched_on": "deepak",
+  "finished_on": "deepak"
+ },
+ "yolo26s_rgb_seed7@rasmd": {
+  "launched_on": "deepak",
+  "finished_on": "deepak"
+ },
+ "yolo26s_swir_seed7@rasmd": {
+  "launched_on": "sourabh",
+  "finished_on": "sourabh"
+ },
+ "rtdetr-l_rgbn_seed7@iddaw": {
+  "launched_on": "deepak",
+  "finished_on": "deepak"
+ },
+ "yolo26n_rgb_seed7@rasmd": {
+  "launched_on": "deepak",
+  "finished_on": "deepak"
+ },
+ "yolo26s_rgbn_seed7@rasmd": {
+  "launched_on": "deepak",
+  "finished_on": "deepak"
+ },
+ "seed7_rgb@leakfree": {
+  "launched_on": "sourabh",
+  "finished_on": "sourabh"
+ },
+ "seed7_nir@leakfree": {
+  "launched_on": "sourabh",
+  "finished_on": "sourabh"
+ },
+ "yolo26m_rgb_seed7@rasmd": {
+  "launched_on": "sourabh",
+  "finished_on": "sourabh"
+ },
+ "yolo26n_swir_seed7@rasmd": {
+  "launched_on": "deepak",
+  "finished_on": "deepak"
+ },
+ "yolo26n_rgbn_seed7@rasmd": {
+  "launched_on": "deepak",
+  "finished_on": "deepak"
+ },
+ "yolo26m_swir_seed7@rasmd": {
+  "launched_on": "deepak",
+  "finished_on": "deepak"
+ },
+ "yolo26m_rgbn_seed7@rasmd": {
+  "launched_on": "sourabh",
+  "finished_on": "sourabh"
+ },
+ "yolo26n-acm_rgbn_seed7@rasmd": {
+  "launched_on": "deepak",
+  "finished_on": "deepak"
+ },
+ "yolo26n-cft_rgbn_seed7@iddaw": {
+  "launched_on": "deepak",
+  "finished_on": "deepak"
+ },
+ "yolo26m-acm_rgbn_seed7@rasmd": {
+  "launched_on": "sourabh",
+  "finished_on": "sourabh"
+ },
+ "yolo26s-acm_rgbn_seed7@rasmd": {
+  "launched_on": "deepak",
+  "finished_on": "deepak"
+ },
+ "yolo26s_rgb_seed7@rasmd-official": {
+  "launched_on": "deepak",
+  "finished_on": "deepak"
+ },
+ "yolo26s_swir_seed7@rasmd-official": {
+  "launched_on": "deepak",
+  "finished_on": "deepak"
+ },
+ "yolo26s-cft_rgbn_seed7@iddaw": {
+  "launched_on": "deepak",
+  "finished_on": "deepak"
+ },
+ "yolo26s-acmia_rgbn_seed7@iddaw": {
+  "launched_on": "sourabh",
+  "finished_on": "sourabh"
+ },
+ "yolo26s-acmlum_rgbn_seed7@iddaw": {
+  "launched_on": "sourabh",
+  "finished_on": "sourabh"
+ },
+ "yolo26n_rgb_seed123@iddaw": {
+  "launched_on": "sourabh",
+  "finished_on": "sourabh"
+ },
+ "yolo26n-acmia_rgbn_seed7@iddaw": {
+  "launched_on": "deepak",
+  "finished_on": "deepak"
+ },
+ "yolo26n_rgbn_seed123@iddaw": {
+  "launched_on": "sourabh",
+  "finished_on": "sourabh"
+ },
+ "yolo26m-cft_rgbn_seed7@iddaw": {
+  "launched_on": "deepak",
+  "finished_on": "deepak"
+ },
+ "yolo26n-acmlum_rgbn_seed7@iddaw": {
+  "launched_on": "deepak",
+  "finished_on": "deepak"
+ },
+ "yolo26s_rgb_seed123@iddaw": {
+  "launched_on": "sourabh",
+  "finished_on": "sourabh"
+ },
+ "yolo26m-acmia_rgbn_seed7@iddaw": {
+  "launched_on": "sourabh",
+  "finished_on": "sourabh"
+ },
+ "yolo26s_rgbn_seed123@iddaw": {
+  "launched_on": "sourabh",
+  "finished_on": "sourabh"
+ },
+ "yolo26s-acm_rgbn_seed123@iddaw": {
+  "launched_on": "deepak",
+  "finished_on": "deepak"
+ },
+ "yolo26s_joint_seed123@iddaw": {
+  "launched_on": "deepak",
+  "finished_on": "deepak"
+ },
+ "yolo26n-acm_rgbn_seed123@iddaw": {
+  "launched_on": "sourabh",
+  "finished_on": "sourabh"
+ },
+ "yolo26n_joint_seed123@iddaw": {
+  "launched_on": "deepak",
+  "finished_on": "deepak"
+ },
+ "yolo26s_rgb_seed123@rasmd": {
+  "launched_on": "sourabh",
+  "finished_on": "sourabh"
+ },
+ "yolo26s_swir_seed123@rasmd": {
+  "launched_on": "sourabh",
+  "finished_on": "sourabh"
+ },
+ "yolo26s_rgbn_seed123@rasmd": {
+  "launched_on": "deepak",
+  "finished_on": "deepak"
+ },
+ "yolo26n_rgb_seed123@rasmd": {
+  "launched_on": "sourabh",
+  "finished_on": "sourabh"
+ },
+ "yolo26m-acmlum_rgbn_seed7@iddaw": {
+  "launched_on": "sourabh",
+  "finished_on": "sourabh"
+ },
+ "yolo26m_rgb_seed123@iddaw": {
+  "launched_on": "deepak",
+  "finished_on": "deepak"
+ },
+ "yolo26s-acm_rgbn_seed123@rasmd": {
+  "launched_on": "sourabh",
+  "finished_on": "sourabh"
+ },
+ "yolo26n_swir_seed123@rasmd": {
+  "launched_on": "sourabh",
+  "finished_on": "sourabh"
+ },
+ "rtdetr-l_rgbn_seed123@iddaw": {
+  "launched_on": "deepak",
+  "finished_on": "deepak"
+ },
+ "yolo26n_rgbn_seed123@rasmd": {
+  "launched_on": "sourabh",
+  "finished_on": "sourabh"
+ },
+ "seed123_rgb@leakfree": {
+  "launched_on": "deepak",
+  "finished_on": "deepak"
+ },
+ "yolo26m_rgbn_seed123@iddaw": {
+  "launched_on": "deepak",
+  "finished_on": "deepak"
+ },
+ "yolo26n-acm_rgbn_seed123@rasmd": {
+  "launched_on": "sourabh",
+  "finished_on": "sourabh"
+ },
+ "yolo26m-acm_rgbn_seed123@iddaw": {
+  "launched_on": "sourabh",
+  "finished_on": "sourabh"
+ },
+ "seed123_nir@leakfree": {
+  "launched_on": "sourabh",
+  "finished_on": "sourabh"
+ },
+ "yolo26s_rgb_seed123@rasmd-official": {
+  "launched_on": "sourabh",
+  "finished_on": "sourabh"
+ },
+ "yolo26m_joint_seed123@iddaw": {
+  "launched_on": "deepak",
+  "finished_on": "deepak"
+ },
+ "yolo26m_rgb_seed123@rasmd": {
+  "launched_on": "sourabh",
+  "finished_on": "sourabh"
+ },
+ "yolo26s_swir_seed123@rasmd-official": {
+  "launched_on": "sourabh",
+  "finished_on": "sourabh"
+ },
+ "yolo26s-cft_rgbn_seed123@iddaw": {
+  "launched_on": "deepak",
+  "finished_on": "deepak"
+ },
+ "yolo26m_swir_seed123@rasmd": {
+  "launched_on": "deepak",
+  "finished_on": "deepak"
+ },
+ "yolo26m_rgbn_seed123@rasmd": {
+  "launched_on": "sourabh",
+  "finished_on": "sourabh"
+ },
+ "yolo26s-acmia_rgbn_seed123@iddaw": {
+  "launched_on": "sourabh",
+  "finished_on": "sourabh"
+ },
+ "yolo26m-acm_rgbn_seed123@rasmd": {
+  "launched_on": "sourabh",
+  "finished_on": "sourabh"
+ },
+ "yolo26m-cft_rgbn_seed123@iddaw": {
+  "launched_on": "deepak",
+  "finished_on": "deepak"
+ },
+ "yolo26s-acmlum_rgbn_seed123@iddaw": {
+  "launched_on": "deepak",
+  "finished_on": "deepak"
+ },
+ "yolo26n-cft_rgbn_seed123@iddaw": {
+  "launched_on": "sourabh",
+  "finished_on": "sourabh"
+ },
+ "yolo26n-acmia_rgbn_seed123@iddaw": {
+  "launched_on": "sourabh",
+  "finished_on": "sourabh"
+ },
+ "yolo26n-acmlum_rgbn_seed123@iddaw": {
+  "launched_on": "deepak",
+  "finished_on": "deepak"
+ },
+ "yolo26m-acmia_rgbn_seed123@iddaw": {
+  "launched_on": "deepak",
+  "finished_on": "deepak"
+ },
+ "yolo26m-acmlum_rgbn_seed123@iddaw": {
+  "launched_on": "sourabh",
+  "finished_on": "sourabh"
+ }
+}

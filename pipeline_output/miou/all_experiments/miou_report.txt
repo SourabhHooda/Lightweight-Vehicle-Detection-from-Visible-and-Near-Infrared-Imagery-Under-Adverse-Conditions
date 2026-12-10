@@ -1,0 +1,71 @@
+Box mIoU — baseline vs fine-tuned RT-DETR (test split, 475 images)
+conf=0.25  WBF weights=[1.0, 1.5] iou_thr=0.5  TP match IoU>=0.5
+mIoU = class-mean of each GT's best same-class IoU (misses count as 0)
+mIoU_matched = mean IoU of true-positive pairs only
+
+=== rgb ===
+model                                    fog  lowlight      rain      snow   OVERALL mIoU_match      P      R     F1
+--------------------------------------------------------------------------------------------------------------------
+baseline                              0.6064    0.6216    0.6852    0.4023    0.6018     0.8020  0.368  0.696  0.481
+experiment1 (fine-tuned)              0.6157    0.6089    0.6803    0.3880    0.5955     0.8016  0.359  0.696  0.474
+experiment2 (fine-tuned)              0.6048    0.6135    0.6524    0.5076    0.5933     0.8026  0.386  0.682  0.493
+experiment3_run1_20260905_123311 (fine-tuned)    0.6221    0.5911    0.6580    0.3848    0.5876     0.8027  0.393  0.666  0.494
+experiment4 (fine-tuned)              0.6101    0.6385    0.7183    0.4553    0.6107     0.7974  0.348  0.706  0.466
+experiment6 (fine-tuned)              0.6079    0.6179    0.6808    0.4016    0.5991     0.8015  0.368  0.703  0.483
+experiment7 (fine-tuned)              0.6088    0.6266    0.6957    0.4605    0.6009     0.7954  0.315  0.681  0.430
+experiment8 (fine-tuned)              0.6190    0.6271    0.7043    0.3654    0.6063     0.7990  0.366  0.697  0.480
+experiment9 (fine-tuned)              0.6163    0.6493    0.7319    0.4411    0.6191     0.8008  0.308  0.718  0.431
+
+=== ir ===
+model                                    fog  lowlight      rain      snow   OVERALL mIoU_match      P      R     F1
+--------------------------------------------------------------------------------------------------------------------
+baseline                              0.5745    0.5728    0.6444    0.3616    0.5612     0.7948  0.346  0.652  0.452
+experiment1 (fine-tuned)              0.5612    0.5804    0.6115    0.3428    0.5490     0.7958  0.347  0.641  0.450
+experiment2 (fine-tuned)              0.5420    0.5730    0.6095    0.3869    0.5394     0.7962  0.368  0.626  0.464
+experiment3_run1_20260905_123311 (fine-tuned)    0.5473    0.5568    0.6101    0.3689    0.5398     0.7936  0.354  0.633  0.454
+experiment4 (fine-tuned)              0.5541    0.5265    0.6269    0.3668    0.5422     0.7975  0.366  0.628  0.462
+experiment6 (fine-tuned)              0.5539    0.5605    0.6133    0.3992    0.5469     0.7974  0.373  0.625  0.467
+experiment7 (fine-tuned)              0.5454    0.5386    0.6325    0.3768    0.5404     0.7899  0.323  0.623  0.425
+experiment8 (fine-tuned)              0.5674    0.5703    0.6325    0.4028    0.5595     0.7966  0.343  0.648  0.449
+experiment9 (fine-tuned)              0.5780    0.5823    0.6527    0.4177    0.5713     0.7856  0.278  0.672  0.393
+
+=== wbf_fused ===
+model                                    fog  lowlight      rain      snow   OVERALL mIoU_match      P      R     F1
+--------------------------------------------------------------------------------------------------------------------
+baseline                              0.6226    0.6511    0.7171    0.4331    0.6216     0.7955  0.311  0.739  0.438
+experiment1 (fine-tuned)              0.6299    0.6414    0.7129    0.4275    0.6189     0.7942  0.308  0.737  0.435
+experiment2 (fine-tuned)              0.6166    0.6529    0.6973    0.5641    0.6183     0.7970  0.332  0.723  0.455
+experiment3_run1_20260905_123311 (fine-tuned)    0.6304    0.6286    0.7108    0.4357    0.6153     0.7958  0.324  0.719  0.447
+experiment4 (fine-tuned)              0.6336    0.6544    0.7294    0.4729    0.6290     0.7952  0.310  0.740  0.437
+experiment6 (fine-tuned)              0.6232    0.6508    0.7222    0.4553    0.6231     0.7935  0.329  0.743  0.456
+experiment7 (fine-tuned)              0.6208    0.6362    0.7074    0.4753    0.6134     0.7898  0.280  0.718  0.403
+experiment8 (fine-tuned)              0.6349    0.6469    0.7196    0.4517    0.6262     0.7959  0.312  0.735  0.438
+experiment9 (fine-tuned)              0.6253    0.6609    0.7353    0.4783    0.6286     0.7908  0.257  0.746  0.382
+
+=== Overall mIoU delta: experiment4 (fine-tuned) vs baseline ===
+rgb        mIoU 0.6018 -> 0.6107 (+0.0088)   mIoU_matched 0.8020 -> 0.7974 (-0.0046)
+ir         mIoU 0.5612 -> 0.5422 (-0.0189)   mIoU_matched 0.7948 -> 0.7975 (+0.0027)
+wbf_fused  mIoU 0.6216 -> 0.6290 (+0.0075)   mIoU_matched 0.7955 -> 0.7952 (-0.0003)
+
+Fine-tuned ranking by WBF-fused overall mIoU:
+  experiment4 (fine-tuned)           0.6290
+  experiment9 (fine-tuned)           0.6286
+  experiment8 (fine-tuned)           0.6262
+  experiment6 (fine-tuned)           0.6231
+  experiment1 (fine-tuned)           0.6189
+  experiment2 (fine-tuned)           0.6183
+  experiment3_run1_20260905_123311 (fine-tuned) 0.6153
+  experiment7 (fine-tuned)           0.6134
+
+=== Per-class mIoU (wbf_fused, overall) ===
+class               n_gt                   baseline   experiment1 (fine-tuned)   experiment2 (fine-tuned) experiment3_run1_20260905_123311 (fine-tuned)   experiment4 (fine-tuned)   experiment6 (fine-tuned)   experiment7 (fine-tuned)   experiment8 (fine-tuned)   experiment9 (fine-tuned)
+----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------
+autorickshaw         112                     0.7946                     0.8012                     0.7653                     0.7750                     0.8017                     0.7794                     0.7554                     0.7972                     0.8112
+bicycle                0                        nan                        nan                        nan                        nan                        nan                        nan                        nan                        nan                        nan
+bus                   67                     0.8186                     0.8082                     0.8497                     0.8324                     0.8318                     0.8229                     0.8018                     0.8297                     0.8073
+car                 1226                     0.8714                     0.8634                     0.8634                     0.8616                     0.8685                     0.8711                     0.8604                     0.8725                     0.8711
+caravan                4                     0.0000                     0.0000                     0.0000                     0.0000                     0.0000                     0.0000                     0.0000                     0.0000                     0.0000
+motorcycle           770                     0.5823                     0.5974                     0.5756                     0.5846                     0.5864                     0.5919                     0.5733                     0.5898                     0.5848
+trailer                0                        nan                        nan                        nan                        nan                        nan                        nan                        nan                        nan                        nan
+truck                163                     0.7509                     0.7365                     0.7533                     0.7398                     0.7772                     0.7666                     0.7902                     0.7671                     0.7857
+vehicle_fallback    2317                     0.5332                     0.5258                     0.5208                     0.5139                     0.5376                     0.5295                     0.5124                     0.5273                     0.5403

@@ -1,0 +1,6 @@
+measured 2026-10-10 14:21:54.892908 NVIDIA RTX 5000 Ada Generation
+yolo26m_rgb_seed42 GPU ms 3.95 sd 0.02
+yolo26l_rgb_seed42 GPU ms 4.91 sd 0.12
+yolo26l_joint_seed42 GPU ms 5.01 sd 0.03
+rtdetr-l_joint_seed42 GPU ms 8.32 sd 0.08
+GPU LATENCY DONE

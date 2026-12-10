@@ -1,0 +1,3 @@
+yolo26n-acm rgbn 42
+yolo26s-acm rgbn 42
+yolo26m-acm rgbn 42

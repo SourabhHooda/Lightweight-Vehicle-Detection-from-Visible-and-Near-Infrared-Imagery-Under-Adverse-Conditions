@@ -1,0 +1,7 @@
+# Stage 1 single-band (RGB) checkpoints in scripts/checkpoints/separate, counted 2026-10-10 (parameters of the loaded model; GFLOPs by ultralytics get_flops at 640)
+faster_rcnn faster_rcnn_rgb/faster_rcnn_rgb_best.pt params 43.30M
+fcos fcos_rgb/fcos_best.pt params 32.08M
+retinanet retinanet_rgb3/retinanet_rgb_best.pt params 36.52M
+def_detr def_detr_rgb/def_detr_best.pt params 40.05M
+rtdetr rtdetr_rgb/weights/best.pt params 67.32M GFLOPs@640 232.4
+yolov5xu yolov5xu_rgb_best.pt params 97.21M GFLOPs@640 246.9
