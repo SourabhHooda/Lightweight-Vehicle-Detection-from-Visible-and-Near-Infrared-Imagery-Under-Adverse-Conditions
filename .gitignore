@@ -6,3 +6,4 @@ env/
 .ipynb_checkpoints/
 .env
 *.log
+_workspace/backup_small_assets_2026-10-22.tar.gz
